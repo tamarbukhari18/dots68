@@ -1,0 +1,6 @@
+[user]
+	name = Tamar Bukhari
+	email = tamarbukhari18@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
